@@ -1,7 +1,6 @@
 from pymongo import MongoClient
 from pymongo.server_api import ServerApi
-import certifi
-import os
+
 
 
 MONGO_URI = "mongodb://localhost:27017/"
@@ -20,4 +19,4 @@ except Exception as exc:
     DB_STARTUP_PING_ERROR = str(exc)
 
 db = client["mydatabase"]
-collection = db["tasks"]  # ✅ use tasks collection
+collection = db["Student"]  # ✅ use tasks collection

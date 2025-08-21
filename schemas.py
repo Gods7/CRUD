@@ -1,13 +1,11 @@
-def individual_data(todo):
+def individual_student(student):
     return {
-        "id": str(todo.get("_id")),
-        "title": todo.get("title", ""),
-        "description": todo.get("description", ""),
-        "status": todo.get("status", False),
-        "creation": todo.get("creation"),
-        "updated_at": todo.get("updated_at"),
+        "id": str(student.get("id")),
+        "name": student.get("name", ""),
+        "age": student.get("age", 0),
+        "department": student.get("department", "")
     }
 
 
-def all_tasks(todos):
-    return [individual_data(todo) for todo in todos]
+def all_students(students):
+    return [individual_student(student) for student in students]

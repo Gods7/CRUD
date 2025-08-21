@@ -1,7 +1,7 @@
 from pydantic import BaseModel
 
-
-class Todo(BaseModel):
-    title: str
-    description: str
-    status: bool = False
+class Student(BaseModel):
+    id: int
+    name: str
+    age: int
+    department: str
